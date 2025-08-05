@@ -1,38 +1,21 @@
-.App {
-  text-align: center;
+.bg-color-pd{
+  background-color: #1BBAFF;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.profile-card {
+  width: 100%;
+  max-width: 430px;
+  background: #fff;
+  border-radius: 0 !important;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  border: 0 !important;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.profile-bottom-section{
+  padding: 1.5rem;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+@media (max-width: 576px) {
+  .profile-card {
+    padding: 1rem;
+    border-radius: 1rem;
   }
 }

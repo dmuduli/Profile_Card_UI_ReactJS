@@ -1,0 +1,16 @@
+.tech-stack-section{
+    background-color: #0021CC;
+    background: linear-gradient(90deg, rgba(0, 33, 204, 1) 0%, rgba(0, 243, 255, 1) 100%);
+    padding: 1rem;
+}
+
+.tech-stack-items-grid{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.tech-stack-items-grid .tech-item{
+    border: 1px solid #fff;
+    border-radius: 4px;
+}
